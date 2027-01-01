@@ -22,7 +22,7 @@
       --border: #e6d7c3;
     }
 
-- { box-sizing: border-box; }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -77,8 +77,10 @@
       position: absolute;
       width: 58px;
       height: 58px;
-      z-index: 0;
-      opacity: 0.92;
+      z-index: 4;
+      pointer-events: none;
+      opacity: 0.96;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.16));
     }
     .mini-cat-1 { top: -22px; right: -14px; animation: swayCat 3.2s ease-in-out infinite; }
     .mini-cat-2 { bottom: -22px; left: -14px; animation: swayCat 2.9s ease-in-out infinite reverse; }
@@ -512,7 +514,7 @@
     <div class="song-gate-card">
       <div class="song-gate-icon">🐈‍⬛💙</div>
       <h2 class="song-gate-msg">الاغنية دى عشانك انتى ياريت تسمعيها و انتى بتقرائى الظرف</h2>
-      <div class="song-gate-track">Fadel Chaker - Sahak lsho2</div>
+      <div class="song-gate-track">Fadel Chaker - Kifek 3a fra2e</div>
       <button id="ready-letter-btn" class="ready-letter-btn" type="button">مستعد تقراء الجواب</button>
     </div>
   </section>
@@ -521,7 +523,7 @@
   <main id="letter-page">
     <div class="music-banner">
       <span>🐈‍⬛💙</span>
-      <span class="music-banner-track">Fadel Chaker - Sahak lsho2</span>
+      <span class="music-banner-track">Fadel Chaker - Kifek 3a fra2e</span>
     </div>
 
     <article class="paper-sheet">
@@ -537,7 +539,7 @@
 
 حقك عليا عن أي لحظة حسّيتي فيها بعدم أمان أو لخبطة مني، ويارب تكوني دايمًا مطمنة. حبي ليكي كان حقيقي من أوله، حتى لو تصرفاتي في فترات ما كانتش قدّ اللي تستحقيه. مهما كانت المسافات، أنا متقبّل مساحتك دلوقتي وبدعيلك بالخير من قلبي.
 
-النهاردة يوم ميلادي والسنة الميلادية الجديدة، وحبيت أشاركك فرحته: كل سنة وإنتي طيبة وبخير، ويا رب توصلي لكل اللي بتحلمي بيه في الرسم وفي حياتك.</div>
+النهاردة يوم ميلادي والسنة الميلادية الجديدة، وحبيت أشاركك الفرحة: كل سنة وإنتي طيبة وبخير، ويا رب توصلي لكل اللي بتحلمي بيه في الرسم وفي حياتك.</div>
 
       <div class="letter-closing">بحبك بحبك بحبك 🐈‍⬛💙</div>
 
@@ -607,7 +609,8 @@
     const AUDIO_CANDIDATES = [
       "song.m4a",
       "song.mp3",
-      "Fadel Chaker - Sahak Isho2  _ 2025 _ فضل شاكر - صحاك الشوق.m4a"
+      "Fadel Chaker - Kifek 3a fra2e.m4a",
+      "Fadel Chaker - Kifek 3a fra2e.mp3"
     ];
     let activeAudioSrc = null;
 
